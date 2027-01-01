@@ -30,6 +30,11 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 
 ## 💻 Program
 
+<img width="495" height="499" alt="{144F2498-1652-42E5-B3D0-CBBFB1459756}" src="https://github.com/user-attachments/assets/8b4b9ecf-febc-40d2-bee1-1878331e8f3e" />
+
 ## Output
 
+<img width="541" height="171" alt="{F19EC62E-3F9C-450E-9B57-B981066F32F8}" src="https://github.com/user-attachments/assets/4e9d203d-e7f5-4c5b-a010-49094184a10b" />
+
 ## Result
+Thus the python program for abstract class and method has been successfully executed.
