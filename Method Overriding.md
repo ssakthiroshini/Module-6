@@ -15,6 +15,11 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
+<img width="483" height="406" alt="{9573DB53-AB5B-43CC-BE2D-E680DE7F4993}" src="https://github.com/user-attachments/assets/5ae30631-1b44-4ffb-8907-c342db6f5bb6" />
+
 ## OUTPUT
 
+<img width="587" height="153" alt="{31B913CF-8217-4906-A862-CEAF95CFFC7D}" src="https://github.com/user-attachments/assets/9e7207b3-156f-497b-b2f7-4dba41ff4340" />
+
 ## RESULT
+Thus the python program to override-Fish and Shark class inheritence has been successfully executed.
